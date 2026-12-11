@@ -4,159 +4,159 @@
     "metrics": {
       "BHEL.NS": {
         "symbol": "BHEL.NS",
-        "price": 429.3,
+        "price": NaN,
         "ema_50": 425.42,
-        "dma_200": 380.94,
-        "rsi_14": 46.37,
-        "is_structural_bull": true,
+        "dma_200": 381.54,
+        "rsi_14": 47.18,
+        "is_structural_bull": false,
         "market_structure": "BULLISH (HH/HL)",
         "debt_ratio": 22.496,
         "margins": 0.07595,
-        "timestamp": "2026-12-11T03:21:00.755253"
+        "timestamp": "2026-12-11T22:15:02.132828"
       },
       "MTARTECH.NS": {
         "symbol": "MTARTECH.NS",
-        "price": 7186.0,
-        "ema_50": 6599.64,
-        "dma_200": 6230.15,
-        "rsi_14": 80.69,
-        "is_structural_bull": true,
+        "price": NaN,
+        "ema_50": 6599.65,
+        "dma_200": 6242.57,
+        "rsi_14": 97.12,
+        "is_structural_bull": false,
         "market_structure": "RANGE_BOUND / FLATTENING",
         "debt_ratio": 64.616,
         "margins": 0.13987,
-        "timestamp": "2026-12-11T03:21:01.397789"
+        "timestamp": "2026-12-11T22:15:02.367461"
       },
       "WALCHANNAG.NS": {
         "symbol": "WALCHANNAG.NS",
-        "price": 177.69,
+        "price": NaN,
         "ema_50": 190.82,
-        "dma_200": 210.68,
-        "rsi_14": 43.13,
+        "dma_200": 210.86,
+        "rsi_14": 42.38,
         "is_structural_bull": false,
         "market_structure": "BEARISH (LH/LL)",
         "debt_ratio": 67.84,
         "margins": 0.025840001,
-        "timestamp": "2026-12-11T03:21:01.982537"
+        "timestamp": "2026-12-11T22:15:02.593762"
       },
       "LT.NS": {
         "symbol": "LT.NS",
         "price": NaN,
-        "ema_50": 4016.12,
-        "dma_200": 3939.91,
-        "rsi_14": 42.76,
+        "ema_50": 4019.92,
+        "dma_200": 3939.28,
+        "rsi_14": 40.93,
         "is_structural_bull": false,
         "market_structure": "BEARISH (LH/LL)",
         "debt_ratio": 105.287,
         "margins": 0.05789,
-        "timestamp": "2026-12-11T03:21:02.512832"
+        "timestamp": "2026-12-11T22:15:02.832700"
       },
       "NTPC.NS": {
         "symbol": "NTPC.NS",
-        "price": 313.55,
+        "price": NaN,
         "ema_50": 320.56,
-        "dma_200": 346.07,
-        "rsi_14": 41.62,
+        "dma_200": 346.0,
+        "rsi_14": 43.87,
         "is_structural_bull": false,
         "market_structure": "BEARISH (LH/LL)",
         "debt_ratio": 126.0,
         "margins": 0.14822,
-        "timestamp": "2026-12-11T03:21:03.060027"
+        "timestamp": "2026-12-11T22:15:03.074429"
       },
       "JIOFIN.NS": {
         "symbol": "JIOFIN.NS",
-        "price": 212.65,
+        "price": NaN,
         "ema_50": 221.84,
-        "dma_200": 234.89,
-        "rsi_14": 31.01,
+        "dma_200": 234.76,
+        "rsi_14": 32.61,
         "is_structural_bull": false,
         "market_structure": "BEARISH (LH/LL)",
         "debt_ratio": 31.949,
         "margins": 0.42805,
-        "timestamp": "2026-12-11T03:21:03.572884"
+        "timestamp": "2026-12-11T22:15:03.302675"
       },
       "MOTHERSON.NS": {
         "symbol": "MOTHERSON.NS",
-        "price": 165.0,
+        "price": NaN,
         "ema_50": 162.85,
-        "dma_200": 145.67,
-        "rsi_14": 49.52,
-        "is_structural_bull": true,
+        "dma_200": 145.74,
+        "rsi_14": 48.3,
+        "is_structural_bull": false,
         "market_structure": "BULLISH (HH/HL)",
         "debt_ratio": 47.731,
         "margins": 0.034140002,
-        "timestamp": "2026-12-11T03:21:04.264705"
+        "timestamp": "2026-12-11T22:15:03.552303"
       },
       "MSUMI.NS": {
         "symbol": "MSUMI.NS",
-        "price": 40.24,
+        "price": NaN,
         "ema_50": 38.92,
-        "dma_200": 38.6,
-        "rsi_14": 43.28,
-        "is_structural_bull": true,
+        "dma_200": 38.58,
+        "rsi_14": 29.59,
+        "is_structural_bull": false,
         "market_structure": "RANGE_BOUND / FLATTENING",
         "debt_ratio": 13.838,
         "margins": 0.050329998,
-        "timestamp": "2026-12-11T03:21:05.006355"
+        "timestamp": "2026-12-11T22:15:03.775811"
       },
       "INFY.NS": {
         "symbol": "INFY.NS",
-        "price": 1228.0,
+        "price": NaN,
         "ema_50": 1134.32,
-        "dma_200": 1125.84,
-        "rsi_14": 71.65,
-        "is_structural_bull": true,
+        "dma_200": 1124.81,
+        "rsi_14": 71.09,
+        "is_structural_bull": false,
         "market_structure": "RANGE_BOUND / FLATTENING",
         "debt_ratio": 8.567,
         "margins": 0.16217,
-        "timestamp": "2026-12-11T03:21:05.546911"
+        "timestamp": "2026-12-11T22:15:04.040449"
       },
       "TATASTEEL.NS": {
         "symbol": "TATASTEEL.NS",
-        "price": 162.16,
+        "price": NaN,
         "ema_50": 173.36,
-        "dma_200": 189.52,
-        "rsi_14": 27.06,
+        "dma_200": 189.47,
+        "rsi_14": 29.12,
         "is_structural_bull": false,
         "market_structure": "BEARISH (LH/LL)",
         "debt_ratio": 96.863,
         "margins": 0.04705,
-        "timestamp": "2026-12-11T03:21:06.074945"
+        "timestamp": "2026-12-11T22:15:04.283328"
       },
       "NATIONALUM.NS": {
         "symbol": "NATIONALUM.NS",
-        "price": 301.1,
+        "price": NaN,
         "ema_50": 318.45,
-        "dma_200": 359.63,
-        "rsi_14": 46.26,
+        "dma_200": 359.76,
+        "rsi_14": 48.6,
         "is_structural_bull": false,
         "market_structure": "BEARISH (LH/LL)",
         "debt_ratio": 0.233,
         "margins": 0.34965,
-        "timestamp": "2026-12-11T03:21:06.614001"
+        "timestamp": "2026-12-11T22:15:04.528281"
       },
       "BALUFORGE.NS": {
         "symbol": "BALUFORGE.NS",
         "price": NaN,
-        "ema_50": 508.61,
-        "dma_200": 486.27,
-        "rsi_14": 45.93,
+        "ema_50": 508.42,
+        "dma_200": 486.31,
+        "rsi_14": 43.35,
         "is_structural_bull": false,
         "market_structure": "BEARISH (LH/LL)",
         "debt_ratio": 12.316,
         "margins": 0.23297001,
-        "timestamp": "2026-12-11T03:21:07.124847"
+        "timestamp": "2026-12-11T22:15:04.753453"
       },
       "PNB.NS": {
         "symbol": "PNB.NS",
-        "price": 151.18,
+        "price": NaN,
         "ema_50": 135.94,
-        "dma_200": 115.56,
-        "rsi_14": 44.07,
-        "is_structural_bull": true,
+        "dma_200": 115.53,
+        "rsi_14": 43.19,
+        "is_structural_bull": false,
         "market_structure": "BULLISH (HH/HL)",
         "debt_ratio": 0.0,
         "margins": 0.38777,
-        "timestamp": "2026-12-11T03:21:07.676890"
+        "timestamp": "2026-12-11T22:15:04.999463"
       }
     }
   }
